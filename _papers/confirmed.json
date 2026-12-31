@@ -1,6 +1,13 @@
 [
   {
     "year": "2027",
+    "venue": "PKC · Accepted",
+    "title": "A Generic, UC-Secure Framework for Asymmetric PAKE from aLPKE",
+    "authors": "Tao Liu, Jianting Ning*, Debiao He, Shuai Han, You Lyu, Xinyi Huang, Cong Peng",
+    "doi": ""
+  },
+  {
+    "year": "2027",
     "venue": "AAAI · Accepted",
     "title": "SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data",
     "authors": "Yingying Huang, Zirui Gong, Jianting Ning*, Min Luo, Zongyang Zhang, Leo Yu Zhang",
