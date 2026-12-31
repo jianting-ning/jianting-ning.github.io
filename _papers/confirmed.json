@@ -85,7 +85,7 @@
     "year": "2026",
     "venue": "IEEE TSC",
     "title": "HSSCOA: Constant-Round Secure Collaborative Analytics on Secret-Shared Database",
-    "authors": "Jiehang Zhuang, Zoe Lin Jiang, Jianting Ning*, Peng Yang, Siu-Ming Yiu, Chuangyi Liu, Junbin Fang, Xuan Wang",
+    "authors": "Jiehang Zhuang, Zoe Lin Jiang*, Jianting Ning*, Peng Yang, Siu-Ming Yiu, Chuangyi Liu, Junbin Fang, Xuan Wang",
     "doi": "10.1109/TSC.2026.3685314"
   },
   {
