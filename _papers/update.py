@@ -111,7 +111,54 @@ def sync_openalex():
         page += 1
 
 
+
+# CCF catalogue, 7th edition (2026). Classify venues, not individual paper types.
+CCF = {}
+def venues_in(en, zh, kind, **tiers):
+    for tier, names in tiers.items():
+        for name in names.split('|'):
+            CCF[name] = (en, zh, kind, tier)
+
+security = ('Network and Information Security', '网络与信息安全')
+venues_in(*security, 'conference', A='ACM CCS|USENIX Security|NDSS|IEEE S&P', B='ASIACRYPT|ESORICS|PKC', C='CT-RSA')
+venues_in(*security, 'journal', A='IEEE TIFS|IEEE TDSC')
+venues_in('Artificial Intelligence', '人工智能', 'conference', A='AAAI|ICML', B='IJCAI')
+venues_in('Computer Networks', '计算机网络', 'conference', A='IEEE INFOCOM')
+venues_in('Computer Networks', '计算机网络', 'journal', A='IEEE TMC', C='IEEE Internet of Things Journal')
+venues_in('Computer Architecture, Parallel and Distributed Computing, and Storage', '计算机体系结构、并行与分布计算、存储系统', 'journal', A='IEEE TC|IEEE TCAD')
+venues_in('Software Engineering, Systems Software and Programming Languages', '软件工程、系统软件、程序设计语言', 'journal', A='IEEE TSC')
+venues_in('Databases, Data Mining and Information Retrieval', '数据库、数据挖掘、内容检索', 'journal', A='IEEE TKDE')
+cross = ('Interdisciplinary and Emerging Areas', '交叉、综合、新兴')
+venues_in(*cross, 'conference', A='WWW')
+venues_in(*cross, 'journal', A='Science China Information Sciences', B='IEEE Transactions on Intelligent Transportation Systems')
+
+def bilingual(en, zh):
+    return f'<span lang="en">{escape(en)}</span><span lang="zh">{escape(zh)}</span>'
+
+def notes(record, group):
+    name = record['venue'].split(' ·')[0]
+    parts = []
+    if name in CCF:
+        en, zh, kind, tier = CCF[name]
+        cn = '期刊' if kind == 'journal' else '会议'
+        parts.append(bilingual(f'CCF {tier} {kind} in {en}', f'CCF {zh}领域 {tier} 类{cn}'))
+    if name in ('ACM CCS','USENIX Security','NDSS','IEEE S&P'):
+        parts.append(bilingual('One of the four leading security conferences','国际四大安全顶会之一'))
+    if name == 'ASIACRYPT':
+        parts.append(bilingual('One of the three flagship cryptography conferences','国际三大密码学顶会之一'))
+    if name == 'ESORICS' and record['year']=='2016' and record['authors'].startswith('Jianting Ning'):
+        parts.append(bilingual('Third consecutive year as first author at ESORICS (2014–2016)', '连续第三年以第一作者在 ESORICS 发表论文（2014–2016）'))
+    if record.get('award'):
+        parts.append('<span class="award">'+bilingual('ESORICS 2020 Best Paper Award', 'ESORICS 2020 最佳论文奖')+'</span>')
+    if 'Jianting Ning*' in record['authors']:
+        parts.append(bilingual('Co-corresponding author','共同通讯作者') if record['authors'].count('*')>1 else bilingual('Corresponding author','通讯作者'))
+    return '<div class="rank">'+' · '.join(parts)+'</div>'
+
 def paper(record, group):
+    if record['title'].startswith('Pine:') and record['venue']=='ESORICS':
+        record = dict(record, doi='10.1007/978-3-030-58951-6_1', authors=re.sub(r'Xinyi Huang(?![*])','Xinyi Huang*',record['authors']))
+    if 'Jianting Ning*' in record['authors']:
+        group = 'primary' 
     title = record['title']
     scholar = 'https://scholar.google.com/scholar?q=' + quote('"' + title + '"')
     doi = record.get('doi', '')
@@ -124,15 +171,13 @@ def paper(record, group):
     links += f'<a href="{escape(scholar)}">Scholar ↗︎</a>'
     if record.get('source') == 'OpenAlex':
         links += '<span lang="en">Correspondence via OpenAlex</span><span lang="zh">通讯身份由 OpenAlex 标注</span>'
-    if record.get('award'):
-        links += '<span class="award">★ Best Paper Award</span>'
     authors = re.sub(r'Jianting Ning\*?', r'<b>\g<0></b>', escape(record['authors']))
     year = escape(record['year'] or 'unknown')
     alias = escape(record.get('alias', ''))
     return (f'<div class="paper" data-list="{group}" data-year="{year}" data-alias="{alias}">\n'
             f'<a class="title" href="{escape(primary)}">{escape(title)}</a>\n'
             f'<div>{authors}</div>\n<div class="meta"><strong>{escape(record["venue"])}</strong>'
-            f'{links}</div>\n</div>')
+            f'{links}</div>{notes(record, group)}\n</div>')
 
 
 def render():
