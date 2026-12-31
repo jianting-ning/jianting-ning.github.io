@@ -11,8 +11,8 @@
     "title": "Dual access control for cloud-based data storage and sharing",
     "year": "2022",
     "venue": "IEEE TDSC",
-    "authors": "Jianting Ning, Xinyi Huang, Willy Susilo, Kaitai Liang, Ximeng Liu, Yinghui Zhang",
-    "doi": "",
+    "authors": "Jianting Ning, Xinyi Huang*, Willy Susilo, Kaitai Liang, Ximeng Liu, Yinghui Zhang",
+    "doi": "10.1109/TDSC.2020.3011525",
     "award": false
   },
   {
@@ -43,16 +43,16 @@
     "title": "Passive Attacks Against Searchable Encryption",
     "year": "2019",
     "venue": "IEEE TIFS",
-    "authors": "Jianting Ning, Jia Xu, Kaitai Liang, Fan Zhang, Ee-Chien Chang",
-    "doi": "",
+    "authors": "Jianting Ning, Jia Xu*, Kaitai Liang, Fan Zhang, Ee-Chien Chang",
+    "doi": "10.1109/TIFS.2018.2866321",
     "award": false
   },
   {
     "title": "White-Box Traceable Ciphertext-Policy Attribute-Based Encryption Supporting Flexible Attributes",
     "year": "2015",
     "venue": "IEEE TIFS",
-    "authors": "Jianting Ning, Xiaolei Dong, Zhenfu Cao, Lifei Wei, and Xiaodong Lin",
-    "doi": "",
+    "authors": "Jianting Ning, Xiaolei Dong*, Zhenfu Cao*, Lifei Wei, and Xiaodong Lin",
+    "doi": "10.1109/TIFS.2015.2405905",
     "award": false
   },
   {
@@ -66,8 +66,8 @@
     "year": "2018",
     "venue": "IEEE TIFS",
     "title": "Auditable σ-Times Outsourced Attribute-Based Encryption for Access Control in Cloud Computing",
-    "authors": "Jianting Ning, Zhenfu Cao, Xiaolei Dong, Hui Ma, Lifei Wei, Kaitai Liang",
-    "doi": ""
+    "authors": "Jianting Ning, Zhenfu Cao, Xiaolei Dong, Hui Ma, Lifei Wei*, Kaitai Liang",
+    "doi": "10.1109/TIFS.2017.2738601"
   },
   {
     "year": "2018",
@@ -94,22 +94,22 @@
     "year": "2021",
     "venue": "IEEE TSC",
     "title": "CryptCloud+: Secure and Expressive Data Access Control for Cloud Storage",
-    "authors": "Jianting Ning, Zhenfu Cao, Xiaolei Dong, Kaitai Liang, Lifei Wei, Kim-Kwang Raymond Choo",
+    "authors": "Jianting Ning, Zhenfu Cao, Xiaolei Dong, Kaitai Liang, Lifei Wei*, Kim-Kwang Raymond Choo",
     "doi": "10.1109/tsc.2018.2791538"
   },
   {
     "year": "2016",
     "venue": "ESORICS",
     "title": "Traceable CP-ABE with Short Ciphertexts: How to Catch People Selling Decryption Devices on eBay Efficiently",
-    "authors": "Jianting Ning, Zhenfu Cao, Xiaolei Dong, Junqing Gong, and Jie Chen",
-    "doi": ""
+    "authors": "Jianting Ning, Zhenfu Cao*, Xiaolei Dong*, Junqing Gong, and Jie Chen*",
+    "doi": "10.1007/978-3-319-45741-3_28"
   },
   {
     "year": "2015",
     "venue": "ESORICS",
     "title": "Accountable Authority Ciphertext-Policy Attribute-Based Encryption with White-Box Traceability and Public Auditing in the Cloud",
-    "authors": "Jianting Ning, Zhenfu Cao, Xiaolei Dong, and Lifei Wei",
-    "doi": ""
+    "authors": "Jianting Ning, Zhenfu Cao*, Xiaolei Dong*, and Lifei Wei",
+    "doi": "10.1007/978-3-319-24177-7_14"
   },
   {
     "year": "2014",
@@ -129,15 +129,15 @@
     "year": "2023",
     "venue": "ASIACRYPT",
     "title": "Improved Fully Adaptive Decentralized MA-ABE for NC1 from MDDH",
-    "authors": "Jie Chen, Qiaohan Chu, Ying Gao, Jianting Ning, and Luping Wang",
-    "doi": ""
+    "authors": "Jie Chen, Qiaohan Chu*, Ying Gao, Jianting Ning, and Luping Wang",
+    "doi": "10.1007/978-981-99-8733-7_1"
   },
   {
     "year": "2016",
     "venue": "Science China Information Sciences",
     "title": "Traceable and Revocable CP-ABE with Shorter Ciphertexts",
-    "authors": "Jianting Ning, Zhenfu Cao, Xiaolei Dong, and Lifei Wei",
-    "doi": ""
+    "authors": "Jianting Ning, Zhenfu Cao*, Xiaolei Dong, and Lifei Wei",
+    "doi": "10.1007/s11432-016-0062-7"
   },
   {
     "year": "2026",
