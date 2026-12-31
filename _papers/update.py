@@ -135,6 +135,26 @@ venues_in(*cross, 'journal', A='Science China Information Sciences', B='IEEE Tra
 def bilingual(en, zh):
     return f'<span lang="en">{escape(en)}</span><span lang="zh">{escape(zh)}</span>'
 
+VENUE_NAMES = {short: (names[0], short) for short, names in read('venues.json').items()}
+VENUE_NAMES.update({
+    'AAAI': ('AAAI Conference on Artificial Intelligence', 'AAAI'),
+    'IEEE INFOCOM': ('IEEE Conference on Computer Communications', 'IEEE INFOCOM'),
+    'ESORICS': ('European Symposium on Research in Computer Security', 'ESORICS'),
+    'PKC': ('International Conference on Practice and Theory of Public-Key Cryptography', 'PKC'),
+    'CT-RSA': ("Cryptographers’ Track at the RSA Conference", 'CT-RSA'),
+    'ASIACRYPT': ('International Conference on the Theory and Application of Cryptology and Information Security', 'ASIACRYPT'),
+    'Science China Information Sciences': ('Science China Information Sciences', 'SCIS'),
+    'IEEE Internet of Things Journal': ('IEEE Internet of Things Journal', 'IEEE IoT-J'),
+    'IEEE Transactions on Intelligent Transportation Systems': ('IEEE Transactions on Intelligent Transportation Systems', 'IEEE T-ITS'),
+})
+
+def venue_label(value):
+    name, sep, status = value.partition(' · ')
+    full, short = VENUE_NAMES.get(name, (name, ''))
+    label = f'{full} ({short})' if short else full
+    return escape(label + sep + status)
+
+
 def notes(record, group):
     name = record['venue'].split(' ·')[0]
     parts = []
@@ -176,7 +196,7 @@ def paper(record, group):
     alias = escape(record.get('alias', ''))
     return (f'<div class="paper" data-list="{group}" data-year="{year}" data-alias="{alias}">\n'
             f'<a class="title" href="{escape(primary)}">{escape(title)}</a>\n'
-            f'<div>{authors}</div>\n<div class="meta"><strong>{escape(record["venue"])}</strong>'
+            f'<div>{authors}</div>\n<div class="meta"><strong data-venue="{escape(record["venue"])}">{venue_label(record["venue"])}</strong>'
             f'{links}</div>{notes(record, group)}\n</div>')
 
 
