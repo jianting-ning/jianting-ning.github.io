@@ -1,0 +1,73 @@
+name: Academic homepage
+on:
+  push:
+    branches: [master, main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions: {}
+concurrency:
+  group: academic-homepage
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    outputs:
+      publish: ${{ steps.save.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Update publication metadata
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 _papers/update.py
+      - name: Check and save the generated list
+        id: save
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -eu
+          grep -Fq 'HSaFwSwAAAAJ' index.html
+          grep -Fq 'data-list="primary"' index.html
+          git add index.html _papers/automatic.json _papers/review.json _papers/confirmed.json
+          publish=yes
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && git diff --cached --quiet -- index.html; then
+            publish=no
+          fi
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh academic publication list"
+            git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+          fi
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+      - name: Stage homepage and search metadata
+        if: steps.save.outputs.publish == 'yes'
+        run: |
+          mkdir -p public
+          cp index.html sitemap.xml robots.txt public/
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.save.outputs.publish == 'yes'
+        with:
+          path: public
+  deploy:
+    needs: build
+    if: needs.build.outputs.publish == 'yes'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v4
