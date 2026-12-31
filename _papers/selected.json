@@ -1,0 +1,58 @@
+[
+  {
+    "title": "HHGS: Forward-secure Dynamic Group Signatures from Symmetric Primitives",
+    "year": "2026",
+    "venue": "CT-RSA",
+    "authors": "Xuelian Cao, Zheng Yang, Daniel Reijsbergen, Jianting Ning*, Junming Ke, Zhiqiang Ma, and Jianying Zhou",
+    "doi": "10.1007/978-3-032-22931-1_9",
+    "award": false
+  },
+  {
+    "title": "Dual access control for cloud-based data storage and sharing",
+    "year": "2022",
+    "venue": "IEEE TDSC",
+    "authors": "Jianting Ning, Xinyi Huang, Willy Susilo, Kaitai Liang, Ximeng Liu, Yinghui Zhang",
+    "doi": "",
+    "award": false
+  },
+  {
+    "title": "LEAP: Leakage-Abuse Attack on Efficiently Deployable, Efficiently Searchable Encryption with Partially Known Dataset",
+    "year": "2021",
+    "venue": "ACM CCS",
+    "authors": "Jianting Ning, Xinyi Huang, Geong Sen Poh, Jiaming Yuan, Yingjiu Li, Jian Weng, Robert H. Deng",
+    "doi": "",
+    "award": false
+  },
+  {
+    "title": "Pine: Enabling Privacy-Preserving Deep Packet Inspection on TLS with Rule-Hiding and Fast Connection Establishment",
+    "year": "2020",
+    "venue": "ESORICS",
+    "authors": "Jianting Ning, Xinyi Huang, Geong Sen Poh, Shengmin Xu, Jia-Chng Loh, Jian Weng, Robert H Deng",
+    "doi": "",
+    "award": true
+  },
+  {
+    "title": "PrivDPI: Privacy-Preserving Encrypted Traffic Inspection with Reusable Obfuscated Rules",
+    "year": "2019",
+    "venue": "ACM CCS",
+    "authors": "Jianting Ning, Geong Sen Poh, Jia-Ch'ng Loh, Jason Chia, Ee-Chien Chang",
+    "doi": "10.1145/3319535.3354204",
+    "award": false
+  },
+  {
+    "title": "Passive Attacks Against Searchable Encryption",
+    "year": "2019",
+    "venue": "IEEE TIFS",
+    "authors": "Jianting Ning, Jia Xu, Kaitai Liang, Fan Zhang, Ee-Chien Chang",
+    "doi": "",
+    "award": false
+  },
+  {
+    "title": "White-Box Traceable Ciphertext-Policy Attribute-Based Encryption Supporting Flexible Attributes",
+    "year": "2015",
+    "venue": "IEEE TIFS",
+    "authors": "Jianting Ning, Xiaolei Dong, Zhenfu Cao, Lifei Wei, and Xiaodong Lin",
+    "doi": "",
+    "award": false
+  }
+]

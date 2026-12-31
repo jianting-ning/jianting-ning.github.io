@@ -1,0 +1,301 @@
+[
+  {
+    "year": "2027",
+    "venue": "AAAI · Accepted",
+    "title": "SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data",
+    "authors": "Yingying Huang, Zirui Gong, Jianting Ning*, Min Luo, Zongyang Zhang, Leo Yu Zhang",
+    "doi": ""
+  },
+  {
+    "year": "2022",
+    "venue": "NDSS",
+    "title": "Hybrid Trust Multi-party Computation with Trusted Execution Environment",
+    "authors": "Pengfei Wu, Jianting Ning*, Jiamin Shen, Hongbing Wang, Ee-Chien Chang",
+    "doi": "10.14722/ndss.2022.24173"
+  },
+  {
+    "year": "2026",
+    "venue": "USENIX Security",
+    "title": "Differential Trust: Dynamic Multi-Authority Anonymous Credentials with Epoch-Weighted Updates",
+    "authors": "Chen Li, Jianting Ning*, Xiulong Liu, Yulin Liu",
+    "doi": "",
+    "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/li-chen"
+  },
+  {
+    "year": "2026",
+    "venue": "WWW",
+    "title": "Beyond Denial-of-Service: The Puppeteer’s Attack for Fine-Grained Control in Ranking-Based Federated Learning",
+    "authors": "Zhihao Chen, Zirui Gong, Jianting Ning*, Yanjun Zhang, Leo Yu Zhang",
+    "doi": "",
+    "url": "https://gongzir1.github.io/papers/Eca.pdf"
+  },
+  {
+    "year": "2026",
+    "venue": "USENIX Security",
+    "title": "“Do Not Mention This to the User”: Detecting and Understanding Malicious Agent Skills in the Wild",
+    "authors": "Yi Liu, Zhihao Chen, Yanjun Zhang, Gelei Deng, Yuekang Li, Jianting Ning*, Leo Yu Zhang*",
+    "doi": "",
+    "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yi"
+  },
+  {
+    "year": "2026",
+    "venue": "ICML",
+    "title": "Persistent Backdoor Attacks in Class-Incremental Learning via Structural Invariant Anchoring",
+    "authors": "Junhuang Huang, Linshan Hou, Jianting Ning*, Yanjun Zhang, Zhongyun Hua, Leo Yu Zhang",
+    "doi": "",
+    "url": "https://proceedings.mlr.press/v306/huang26n.html"
+  },
+  {
+    "year": "2026",
+    "venue": "IEEE TIFS",
+    "title": "Bhra-VITARIT: Weighted Atomic Swaps for Threshold Services on Scriptless Blockchains",
+    "authors": "Kuan Liu, Jianting Ning*, Lefeng Zhang, Xinyi Huang, Debiao He",
+    "doi": "10.1109/TIFS.2026.3714113"
+  },
+  {
+    "year": "2026",
+    "venue": "IEEE TDSC",
+    "title": "NonP: A Practical and Post-Compromise Secure Dynamic Searchable Symmetric Encryption Scheme for IoT Edge Devices",
+    "authors": "Hongjie Zhang, Jianting Ning*, Xiao Zhang, Xinyi Huang, Debiao He and Lefang Zhang",
+    "doi": "10.1109/TDSC.2026.3747000"
+  },
+  {
+    "year": "2026",
+    "venue": "IEEE TDSC",
+    "title": "Traceable Registered Functional Encryption for Unbounded Inner Product in Web Service Platforms",
+    "authors": "Jinmei Tian, Jianting Ning*, Jian Shen, Kai Zhang, Weijing You, Lefeng Zhang",
+    "doi": "10.1109/TDSC.2026.3716326"
+  },
+  {
+    "year": "2026",
+    "venue": "IEEE TMC",
+    "title": "MarvelMail: An Encrypted Email System With Marvel Revocation Across Mobile Devices",
+    "authors": "Yang Yang, Hui Ma*, Jianting Ning*, Shuaishuai Chang, Bo Li, Weiping Wang",
+    "doi": "10.1109/TMC.2026.3722498",
+    "alias": "CrazyMail: An Encrypted Email System with Crazy Revocation across Mobile Devices"
+  },
+  {
+    "year": "2026",
+    "venue": "IEEE TSC",
+    "title": "HSSCOA: Constant-Round Secure Collaborative Analytics on Secret-Shared Database",
+    "authors": "Jiehang Zhuang, Zoe Lin Jiang, Jianting Ning*, Peng Yang, Siu-Ming Yiu, Chuangyi Liu, Junbin Fang, Xuan Wang",
+    "doi": "10.1109/TSC.2026.3685314"
+  },
+  {
+    "year": "2026",
+    "venue": "IEEE TIFS",
+    "title": "T3AT: Threshold-Authorized, Threshold-Redeemable, and Non-Transferable Anonymous Tokens",
+    "authors": "Xincheng Li, Jian Shen*, Jianting Ning*, Meng Hao, Leo Yu Zhang",
+    "doi": "10.1109/TIFS.2026.3684835"
+  },
+  {
+    "year": "2026",
+    "venue": "IEEE TIFS",
+    "title": "Non-Transferable Anonymous Tokens with Decentralized Issuance by Blind Multisignatures",
+    "authors": "Jingyuan Shen, Jianting Ning* , Qi Feng, Debiao He, Xinyi Huang",
+    "doi": "10.1109/TIFS.2026.3655949"
+  },
+  {
+    "year": "2026",
+    "venue": "IEEE TDSC",
+    "title": "Proof of Persistent Aliveness",
+    "authors": "Xuelian Cao , Zheng Yang* , Jianting Ning* , Chenglu Jin , Zhiming Liu , and Jianying Zhou",
+    "doi": "10.1109/TDSC.2026.3656357"
+  },
+  {
+    "year": "2026",
+    "venue": "IEEE TDSC",
+    "title": "AuthGraph: Authorized Search over Encrypted Social Graph Database with Trusted Hardware",
+    "authors": "Jiawen Wu, Yifan Xu, Kai Zhang*, Pengfei Wu, Yuling Chen, Jianting Ning*",
+    "doi": "10.1109/TDSC.2025.3625560"
+  },
+  {
+    "year": "2025",
+    "venue": "IEEE TDSC",
+    "title": "PrivBox: Privacy-Preserving Deep Packet Inspection with Dual Double-masking Obfuscated Rule Generation",
+    "authors": "Pengfei Wu, Jianting Ning*, Xinyi Huang, Rongmao Chen, Kai Zhang, Kaitai Liang",
+    "doi": "10.1109/TDSC.2025.3557423"
+  },
+  {
+    "year": "2025",
+    "venue": "IEEE TIFS",
+    "title": "TLARDA: threshold label-aggregating remote data auditing in decentralized environment",
+    "authors": "Kuan Liu, Jianting Ning*, Pengfei Wu, Shengmin Xu, Rongmao Chen",
+    "doi": "10.1109/TIFS.2025.3550067"
+  },
+  {
+    "year": "2024",
+    "venue": "IEEE TIFS",
+    "title": "DTACB: Dynamic Threshold Anonymous Credentials With Batch-Showing",
+    "authors": "Chen Li, Jianting Ning*, Shengmin Xu, Chao Lin, Jiguo Li, Jian Shen",
+    "doi": "10.1109/TIFS.2024.3443622"
+  },
+  {
+    "year": "2021",
+    "venue": "IEEE TDSC",
+    "title": "Secure Fine-Grained Encrypted Keyword Search for E-Healthcare Cloud",
+    "authors": "Haijiang Wang, Jianting Ning*, Xinyi Huang, Guiyi Wei, Geong Sen Poh, Ximeng Liu",
+    "doi": "10.1109/tdsc.2019.2916569"
+  },
+  {
+    "year": "2021",
+    "venue": "IEEE TDSC",
+    "title": "Optimized Verifiable Fine-Grained Keyword Search in Dynamic Multi-Owner Settings",
+    "authors": "Yinbin Miao, Robert Deng, Kim-Kwang Raymond Choo, Ximeng Liu, Jianting Ning*, Hongwei Li",
+    "doi": "10.1109/tdsc.2019.2940573"
+  },
+  {
+    "year": "2022",
+    "venue": "IEEE TDSC",
+    "title": "Untouchable Once Revoking: A Practical and Secure Dynamic EHR Sharing System via Cloud",
+    "authors": "Shengmin Xu, Jianting Ning*, Xinyi Huang, Yingjiu Li, Guowen Xu",
+    "doi": "10.1109/TDSC.2021.3106393"
+  },
+  {
+    "year": "2022",
+    "venue": "IEEE TDSC",
+    "title": "Differentially Oblivious Data Analysis with Intel SGX: Design, Optimization, and Evaluation",
+    "authors": "Pengfei Wu, Qi Li, Jianting Ning*, Xinyi Huang, Wei Wu",
+    "doi": "10.1109/TDSC.2021.3106317"
+  },
+  {
+    "year": "2021",
+    "venue": "IEEE TIFS",
+    "title": "K-Time Modifiable and Epoch-Based Redactable Blockchain",
+    "authors": "Shengmin Xu, Jianting Ning*, Jinhua Ma, Xinyi Huang, Robert H. Deng",
+    "doi": "10.1109/TIFS.2021.3107146"
+  },
+  {
+    "year": "2021",
+    "venue": "IEEE TIFS",
+    "title": "Server-Aided Bilateral Access Control for Secure Data Sharing With Dynamic User Groups",
+    "authors": "Shengmin Xu, Jianting Ning*, Xinyi Huang, Jianying Zhou, Robert H. Deng",
+    "doi": "10.1109/TIFS.2021.3113516"
+  },
+  {
+    "year": "2022",
+    "venue": "IEEE TIFS",
+    "title": "Subversion-Resistant and Consistent Attribute-Based Keyword Search for Secure Cloud Storage",
+    "authors": "Kai Zhang, Zhe Jiang, Jianting Ning*, and Xinyi Huang",
+    "doi": "10.1109/TIFS.2022.3172627"
+  },
+  {
+    "year": "2025",
+    "venue": "IEEE TIFS",
+    "title": "RevokAll: Hardware-Assisted Revocable Data Sharing Framework for Full Data Traffic with Rapid Deployment in Cloud-Edge",
+    "authors": "Shuaishuai Chang, Hui Ma*, Jianting Ning*, Yuzhe Li, Lin Su, Bo Li",
+    "doi": "10.1109/TIFS.2025.3583490"
+  },
+  {
+    "year": "2025",
+    "venue": "IEEE TDSC",
+    "title": "Face-CPFNet: Leveraging Disentangled Representations for Dual-Level Soft-Biometric Privacy-Enhancement",
+    "authors": "Zheyu Chen, Zhiqiang Yao*, Biao Jin, Jianting Ning*, Mingwei Lin",
+    "doi": "10.1109/TDSC.2025.3594681"
+  },
+  {
+    "year": "2023",
+    "venue": "IEEE TIFS",
+    "title": "Dual-Server Boolean Data Retrieval for Highly-Scalable Secure File Sharing Services",
+    "authors": "Kai Zhang, Xiwen Wang, Jianting Ning*, and Xinyi Huang",
+    "doi": "10.1109/TIFS.2022.3224669"
+  },
+  {
+    "year": "2023",
+    "venue": "IEEE TDSC",
+    "title": "A Secure EMR Sharing System with Tamper Resistance and Expressive Access Control",
+    "authors": "Shengmin Xu, Jianting Ning*, Yingjiu Li, Yinghui Zhang, Guowen Xu, Xinyi Huang, Robert H. Deng",
+    "doi": "10.1109/TDSC.2021.3126532"
+  },
+  {
+    "year": "2021",
+    "venue": "IEEE TDSC",
+    "title": "PrivHome: Privacy-preserving authenticated communication in smart home environment",
+    "authors": "Geong Sen Poh, Prosanta Gope*, Jianting Ning*",
+    "doi": "10.1109/tdsc.2019.2914911"
+  },
+  {
+    "year": "2023",
+    "venue": "IEEE TDSC",
+    "title": "Differentially Oblivious Two-party Pattern Matching with Sublinear Round Complexity",
+    "authors": "Pengfei Wu, Jianting Ning*, Xinyi Huang, and Joseph K. Liu",
+    "doi": "10.1109/TDSC.2022.3206758"
+  },
+  {
+    "year": "2023",
+    "venue": "IEEE TIFS",
+    "title": "Secure Cloud-Assisted Data Pub/Sub Service with Fine-grained Bilateral Access Control",
+    "authors": "Kai Zhang, Xiwen Wang, Jianting Ning*, Junqing Gong, and Xinyi Huang",
+    "doi": "10.1109/TIFS.2023.3303720"
+  },
+  {
+    "year": "2024",
+    "venue": "IEEE TIFS",
+    "title": "Dynamic Group Time-based One-time Passwords",
+    "authors": "Xuelian Cao, Zheng Yang*, Jianting Ning*, Chenglu Jin, Rongxing Lu, Zhiming Liu and Jianying Zhou",
+    "doi": "10.1109/TIFS.2024.3386350"
+  },
+  {
+    "year": "2025",
+    "venue": "IEEE TDSC",
+    "title": "Secure Reputation-Based Authentication With Malicious Detection in VANETs",
+    "authors": "Xu Yang, Fei Zhu, Xuechao Yang, Junwei Luo, Xun Yi, Jianting Ning*, and Xinyi Huang",
+    "doi": "10.1109/TDSC.2024.3399550"
+  },
+  {
+    "year": "2021",
+    "venue": "IEEE TCAD",
+    "title": "Hpress: A hardware-enhanced proxy re-encryption scheme using secure enclave",
+    "authors": "Fan Zhang, Ziyuan Liang, Cong Zuo, Jun Shao, Jianting Ning*, Jun Sun, Joseph K Liu, and Yibao Bao",
+    "doi": "10.1109/TCAD.2020.3022841"
+  },
+  {
+    "year": "2025",
+    "venue": "IEEE TSC",
+    "title": "KA2SE: Key-Aggregation Authorized Searchable Encryption Scheme for Data Sharing in Wireless Sensor Networks",
+    "authors": "Haijiang Wang, Jianting Ning*, Wei Wu, Chao Lin and Kai Zhang",
+    "doi": "10.1109/TSC.2024.3491378"
+  },
+  {
+    "year": "2021",
+    "venue": "IEEE TSC",
+    "title": "Encryption Switching Service: Securely Switch Your Encrypted Data to Another Format",
+    "authors": "Peng Jiang, Jianting Ning*, Kaitai Liang, Changyu Dong, Jiageng Chen, and Zhenfu Cao",
+    "doi": "10.1109/TSC.2018.2876849"
+  },
+  {
+    "year": "2023",
+    "venue": "IEEE TSC",
+    "title": "Exploring Dynamic Task Loading in SGX-based Distributed Computing",
+    "authors": "Pengfei Wu, Jianting Ning*, Wu Luo, Xinyi Huang, and Debiao He",
+    "doi": "10.1109/TSC.2021.3123511"
+  },
+  {
+    "year": "2023",
+    "venue": "IEEE TSC",
+    "title": "Catch me if you can: A Secure Bilateral Access Control System With Anonymous Credentials",
+    "authors": "Jinhua Ma, Shengmin Xu, Jianting Ning*, Xinyi Huang, and Robert H. Deng",
+    "doi": "10.1109/TSC.2023.3324736"
+  },
+  {
+    "year": "2023",
+    "venue": "IEEE TSC",
+    "title": "Secure Updatable Storage Access Control System for EHRs in the Cloud",
+    "authors": "Jingwei Wang, Xinchun Yin*, Jianting Ning*, Shengmin Xu, Guowen Xu, and Xinyi Huang",
+    "doi": "10.1109/TSC.2022.3232230"
+  },
+  {
+    "year": "2024",
+    "venue": "IEEE TSC",
+    "title": "A Privacy-Preserving and Redactable Healthcare Blockchain System",
+    "authors": "Shengmin Xu, Jianting Ning*, Xiaoguo Li, Jiaming Yuan, Xinyi Huang, Robert H. Deng",
+    "doi": "10.1109/TSC.2024.3356595"
+  },
+  {
+    "year": "2024",
+    "venue": "IEEE TIFS",
+    "title": "FACOS: Enabling Privacy Protection Through Fine-Grained Access Control With On-Chain and Off-Chain System",
+    "authors": "Chao Liu, Cankun Hou, Tianyu Jiang, Jianting Ning*, Hui Qiao*, Yusen Wu",
+    "doi": "10.1109/TIFS.2024.3427311"
+  }
+]

@@ -1,0 +1,492 @@
+[
+  {
+    "title": "Corruption is Futile: Hardware-Assisted Multi-User Searchable Encryption",
+    "venue": "IEEE TDSC",
+    "year": "2026",
+    "doi": "10.1109/tdsc.2026.3725707",
+    "authors": ""
+  },
+  {
+    "title": "Noisy Functional Encryption Revisited: New Constructions From LWE for Differential Privacy",
+    "venue": "IEEE TDSC",
+    "year": "2026",
+    "doi": "10.1109/tdsc.2026.3727428",
+    "authors": ""
+  },
+  {
+    "title": "Parallel Secure Pattern Matching With Differential Privacy and Consistency Checking",
+    "venue": "IEEE TDSC",
+    "year": "2026",
+    "doi": "10.1109/tdsc.2026.3698857",
+    "authors": ""
+  },
+  {
+    "title": "Attribute-Based Credentials With Verifiable Human Binding: Toward Compactness and Revocability",
+    "venue": "IEEE TDSC",
+    "year": "2026",
+    "doi": "10.1109/tdsc.2026.3658312",
+    "authors": ""
+  },
+  {
+    "title": "A Traceable and Revocable Ciphertext Policy Attribute-Based Encryption With Policy Authentication",
+    "venue": "IEEE TDSC",
+    "year": "2025",
+    "doi": "10.1109/tdsc.2025.3631722",
+    "authors": ""
+  },
+  {
+    "title": "Decentralized Multi-Authority Accurate Matchmaking Encryption Scheme for Mobile Social Networks",
+    "venue": "IEEE TMC",
+    "year": "2026",
+    "doi": "10.1109/TMC.2025.3623732",
+    "authors": ""
+  },
+  {
+    "title": "SIBNet: A Variational Information Bottleneck Framework for Suppressing Inference of Latent Speech Attributes",
+    "venue": "IEEE TDSC",
+    "year": "2025",
+    "doi": "10.1109/tdsc.2025.3637273",
+    "authors": ""
+  },
+  {
+    "title": "Weighted Threshold Anonymous Credentials With Redactable Fine-Grained Blind Signature for Auditable Lending System in Blockchains",
+    "venue": "IEEE TDSC",
+    "year": "2025",
+    "doi": "10.1109/tdsc.2025.3640211",
+    "authors": ""
+  },
+  {
+    "title": "Blockchain-Assisted Weighted Threshold EdDSA With Rational Identifiable Aborts",
+    "venue": "IEEE TDSC",
+    "year": "2025",
+    "doi": "10.1109/tdsc.2025.3615713",
+    "authors": ""
+  },
+  {
+    "title": "Verifiable and Lightweight Multi-Round Secure Federated Learning",
+    "venue": "IEEE TDSC",
+    "year": "2025",
+    "doi": "10.1109/tdsc.2025.3606413",
+    "authors": ""
+  },
+  {
+    "title": "Attribute-Based Hierarchical Electronic Health Record Sharing System With Efficient Collaborative Access Control",
+    "venue": "IEEE TIFS",
+    "year": "2026",
+    "doi": "10.1109/tifs.2026.3751568",
+    "authors": ""
+  },
+  {
+    "title": "Efficient Privacy-Preserving User Tracking From Threshold Multi-Party Private Set Intersection",
+    "venue": "IEEE TIFS",
+    "year": "2026",
+    "doi": "10.1109/tifs.2026.3705319",
+    "authors": ""
+  },
+  {
+    "title": "Hardware-Assisted Multi-Receiver Secure Message Transmission Over Corrupted Machines",
+    "venue": "IEEE TDSC",
+    "year": "2026",
+    "doi": "10.1109/tdsc.2026.3748559",
+    "authors": ""
+  },
+  {
+    "title": "Secure Client-side Watermarking Revisited: A Randomized Functional Encryption Perspective",
+    "venue": "IEEE TDSC",
+    "year": "2026",
+    "doi": "10.1109/tdsc.2026.3762443",
+    "authors": ""
+  },
+  {
+    "title": "Weakly-Supervised Prompt-Guided Privacy Enhancement for Soft-Biometric Attributes in Facial Images",
+    "venue": "IEEE TIFS",
+    "year": "2026",
+    "doi": "10.1109/tifs.2026.3737706",
+    "authors": ""
+  },
+  {
+    "title": "EP-GSPR: An Efficient Privacy-Preserving Graph Shortest Path Retrieval Scheme",
+    "venue": "IEEE TMC",
+    "year": "2025",
+    "doi": "10.1109/tmc.2025.3591097",
+    "authors": ""
+  },
+  {
+    "title": "Efficiency Boosting of Secure Cross-Platform Recommender Systems Over Sparse Data",
+    "venue": "IEEE TDSC",
+    "year": "2024",
+    "doi": "10.1109/tdsc.2024.3478786",
+    "authors": ""
+  },
+  {
+    "title": "Efficient Attribute-Based Searchable Encryption With Policy Hiding Over Personal Health Records",
+    "venue": "IEEE TDSC",
+    "year": "2024",
+    "doi": "10.1109/tdsc.2024.3432769",
+    "authors": ""
+  },
+  {
+    "title": "Response-Hiding and Volume-Hiding Verifiable Searchable Encryption With Conjunctive Keyword Search",
+    "venue": "IEEE TC",
+    "year": "2024",
+    "doi": "10.1109/tc.2024.3485172",
+    "authors": ""
+  },
+  {
+    "title": "Flexible Privacy-Preserving Data Computing With Bilateral Access Control for Cloud-Assisted IoT",
+    "venue": "IEEE TDSC",
+    "year": "2025",
+    "doi": "10.1109/tdsc.2024.3525097",
+    "authors": ""
+  },
+  {
+    "title": "New Secure Sparse Inner Product With Applications to Machine Learning",
+    "venue": "IEEE TDSC",
+    "year": "2025",
+    "doi": "10.1109/tdsc.2025.3542761",
+    "authors": ""
+  },
+  {
+    "title": "Pattern Hiding and Authorized Searchable Encryption for Data Sharing in Cloud Storage",
+    "venue": "IEEE TKDE",
+    "year": "2025",
+    "doi": "10.1109/tkde.2025.3537613",
+    "authors": ""
+  },
+  {
+    "title": "The Lives of Others: Snooping on Smartphone Usage Behaviors via Attention-Enabled Multi-Channel Spatiotemporal Information Fusion",
+    "venue": "IEEE TIFS",
+    "year": "2025",
+    "doi": "10.1109/tifs.2025.3637676",
+    "authors": ""
+  },
+  {
+    "title": "Unveiling the Superiority of Unsupervised Learning on GPU Cryptojacking Detection: Practice on Magnetic Side Channel-Based Mechanism",
+    "venue": "IEEE TIFS",
+    "year": "2025",
+    "doi": "10.1109/tifs.2025.3563069",
+    "authors": ""
+  },
+  {
+    "title": "SIMC 2.0: Improved Secure ML Inference Against Malicious Clients",
+    "venue": "IEEE TDSC",
+    "year": "2023",
+    "doi": "10.1109/tdsc.2023.3288557",
+    "authors": ""
+  },
+  {
+    "title": "Verifiable Outsourced Attribute-Based Encryption Scheme for Cloud-Assisted Mobile E-Health System",
+    "venue": "IEEE TDSC",
+    "year": "2023",
+    "doi": "10.1109/tdsc.2023.3292129",
+    "authors": ""
+  },
+  {
+    "title": "An Adaptive Secure and Practical Data Sharing System With Verifiable Outsourced Decryption",
+    "venue": "IEEE TSC",
+    "year": "2023",
+    "doi": "10.1109/tsc.2023.3321314",
+    "authors": ""
+  },
+  {
+    "title": "Time-Controllable Keyword Search Scheme With Efficient Revocation in Mobile E-Health Cloud",
+    "venue": "IEEE TMC",
+    "year": "2023",
+    "doi": "10.1109/tmc.2023.3277702",
+    "authors": ""
+  },
+  {
+    "title": "Communication-Efficient Privacy-Preserving Neural Network Inference via Arithmetic Secret Sharing",
+    "venue": "IEEE TIFS",
+    "year": "2024",
+    "doi": "10.1109/tifs.2024.3420216",
+    "authors": ""
+  },
+  {
+    "title": "FIBNet: Privacy-Enhancing Approach for Face Biometrics Based on the Information Bottleneck Principle",
+    "venue": "IEEE TIFS",
+    "year": "2024",
+    "doi": "10.1109/tifs.2024.3424303",
+    "authors": ""
+  },
+  {
+    "title": "Practical Searchable Symmetric Encryption for Arbitrary Boolean Query-Join in Cloud Storage",
+    "venue": "IEEE TIFS",
+    "year": "2024",
+    "doi": "10.1109/tifs.2024.3486002",
+    "authors": ""
+  },
+  {
+    "title": "VerifyML: Obliviously Checking Model Fairness Resilient to Malicious Model Holder",
+    "venue": "IEEE TDSC",
+    "year": "2023",
+    "doi": "10.1109/tdsc.2023.3290562",
+    "authors": ""
+  },
+  {
+    "title": "ACA: Anonymous, Confidential and Auditable Transaction Systems for Blockchain",
+    "venue": "IEEE TDSC",
+    "year": "2022",
+    "doi": "10.1109/tdsc.2022.3228236",
+    "authors": ""
+  },
+  {
+    "title": "Multi-Client Boolean File Retrieval With Adaptable Authorization Switching for Secure Cloud Search Services",
+    "venue": "IEEE TDSC",
+    "year": "2022",
+    "doi": "10.1109/tdsc.2022.3227650",
+    "authors": ""
+  },
+  {
+    "title": "AADEC: Anonymous and Auditable Distributed Access Control for Edge Computing Services",
+    "venue": "IEEE TIFS",
+    "year": "2022",
+    "doi": "10.1109/tifs.2022.3220030",
+    "authors": ""
+  },
+  {
+    "title": "An Adaptively Secure and Efficient Data Sharing System for Dynamic User Groups in Cloud",
+    "venue": "IEEE TIFS",
+    "year": "2023",
+    "doi": "10.1109/tifs.2023.3305870",
+    "authors": ""
+  },
+  {
+    "title": "Efficient Construction of Verifiable Timed Signatures and Its Application in Scalable Payments",
+    "venue": "IEEE TIFS",
+    "year": "2023",
+    "doi": "10.1109/tifs.2023.3306107",
+    "authors": ""
+  },
+  {
+    "title": "A Traitor-Resistant and Dynamic Anonymous Communication Service for Cloud-Based VANETs",
+    "venue": "IEEE TSC",
+    "year": "2021",
+    "doi": "10.1109/tsc.2021.3071156",
+    "authors": ""
+  },
+  {
+    "title": "Fine-Grained and Controllably Editable Data Sharing With Accountability in Cloud Storage",
+    "venue": "IEEE TDSC",
+    "year": "2021",
+    "doi": "10.1109/tdsc.2021.3100401",
+    "authors": ""
+  },
+  {
+    "title": "Efficient Encrypted Data Search With Expressive Queries and Flexible Update",
+    "venue": "IEEE TSC",
+    "year": "2020",
+    "doi": "10.1109/tsc.2020.3004988",
+    "authors": ""
+  },
+  {
+    "title": "Redactable Blockchain in Decentralized Setting",
+    "venue": "IEEE TIFS",
+    "year": "2022",
+    "doi": "10.1109/tifs.2022.3156808",
+    "authors": ""
+  },
+  {
+    "title": "Secure and Practical Wildcard Searchable Encryption System Based on Inner Product",
+    "venue": "IEEE TSC",
+    "year": "2022",
+    "doi": "10.1109/tsc.2022.3207750",
+    "authors": ""
+  },
+  {
+    "title": "VILS: A Verifiable Image Licensing System",
+    "venue": "IEEE TIFS",
+    "year": "2022",
+    "doi": "10.1109/tifs.2022.3162105",
+    "authors": ""
+  },
+  {
+    "title": "Passive Attacks Against Searchable Encryption",
+    "venue": "IEEE TIFS",
+    "year": "2018",
+    "doi": "10.1109/tifs.2018.2866321",
+    "authors": ""
+  },
+  {
+    "title": "White-Box Traceable CP-ABE for Cloud Storage Service: How to Catch People Leaking Their Access Credentials Effectively",
+    "venue": "IEEE TDSC",
+    "year": "2016",
+    "doi": "10.1109/tdsc.2016.2608343",
+    "authors": ""
+  },
+  {
+    "title": "Auditable $\\sigma $ -Time Outsourced Attribute-Based Encryption for Access Control in Cloud Computing",
+    "venue": "IEEE TIFS",
+    "year": "2017",
+    "doi": "10.1109/tifs.2017.2738601",
+    "authors": ""
+  },
+  {
+    "title": "White-Box Traceable Ciphertext-Policy Attribute-Based Encryption Supporting Flexible Attributes",
+    "venue": "IEEE TIFS",
+    "year": "2015",
+    "doi": "10.1109/tifs.2015.2405905",
+    "authors": ""
+  },
+  {
+    "title": "Privacy-Preserving Federated Deep Learning with Irregular Users",
+    "venue": "IEEE TDSC",
+    "year": "2020",
+    "doi": "10.1109/tdsc.2020.3005909",
+    "authors": ""
+  },
+  {
+    "title": "Match in My Way: Fine-Grained Bilateral Access Control for Secure Cloud-Fog Computing",
+    "venue": "IEEE TDSC",
+    "year": "2020",
+    "doi": "10.1109/tdsc.2020.3001557",
+    "authors": ""
+  },
+  {
+    "title": "CryptCloud+: Secure and Expressive Data Access Control for Cloud Storage",
+    "venue": "IEEE TSC",
+    "year": "2018",
+    "doi": "10.1109/tsc.2018.2791538",
+    "authors": ""
+  },
+  {
+    "title": "Dual Access Control for Cloud-Based Data Storage and Sharing",
+    "venue": "IEEE TDSC",
+    "year": "2020",
+    "doi": "10.1109/tdsc.2020.3011525",
+    "authors": ""
+  },
+  {
+    "title": "LEAP: Leakage-Abuse Attack on Efficiently Deployable, Efficiently Searchable Encryption with Partially Known Dataset",
+    "venue": "ACM CCS",
+    "year": "2021",
+    "doi": "10.1145/3460120.3484540",
+    "authors": ""
+  },
+  {
+    "title": "Blockchain-based efficient verifiable outsourced attribute-based encryption in cloud",
+    "venue": "Computer Standards & Interfaces",
+    "year": "2024",
+    "doi": "10.1016/j.csi.2024.103854",
+    "authors": "Zesen Hou, Jianting Ning*, Xinyi Huang, Shengmin Xu, Leo Yu Zhang"
+  },
+  {
+    "title": "Revocable Policy-Based Chameleon Hash",
+    "venue": "Lecture Notes in Computer Science",
+    "year": "2021",
+    "doi": "10.1007/978-3-030-88418-5_16",
+    "authors": "Shengmin Xu, Jianting Ning*, Jinhua Ma, Guowen Xu, Jiaming Yuan, Robert Huijie Deng"
+  },
+  {
+    "title": "VAL: Volume and Access Pattern Leakage-Abuse Attack with Leaked Documents",
+    "venue": "Lecture Notes in Computer Science",
+    "year": "2022",
+    "doi": "10.1007/978-3-031-17140-6_32",
+    "authors": "Steven Lambregts, H.L. Chen, Jianting Ning*, Kaitai Liang"
+  },
+  {
+    "title": "A new encryption scheme for multivariate quadratic systems",
+    "venue": "Theoretical Computer Science",
+    "year": "2020",
+    "doi": "10.1016/j.tcs.2019.12.032",
+    "authors": "Jiahui Chen, Jianting Ning*, Jie Ling, Terry Shue Chien Lau, Yacheng Wang"
+  },
+  {
+    "title": "PrivDPI: Privacy-Preserving Encrypted Traffic Inspection with Reusable Obfuscated Rules",
+    "venue": "ACM CCS",
+    "year": "2019",
+    "doi": "10.1145/3319535.3354204",
+    "authors": "Jianting Ning*, Geong Sen Poh, Jia-Chng Loh, Jason Chia, Ee‐Chien Chang"
+  },
+  {
+    "title": "Fluent: Round-efficient secure aggregation for private federated learning",
+    "venue": "Computer Standards & Interfaces",
+    "year": "2025",
+    "doi": "10.1016/j.csi.2025.104096",
+    "authors": "Xincheng Li, Jianting Ning*, Geong Sen Poh, Xinchun Yin, Leo Yu Zhang, Tianwei Zhang"
+  },
+  {
+    "title": "Update Recovery Attacks on Encrypted Database within Two Updates using Range Queries Leakage",
+    "venue": "IEEE TDSC",
+    "year": "2020",
+    "doi": "10.1109/tdsc.2020.3015997",
+    "authors": ""
+  },
+  {
+    "title": "Group Time-based One-time Passwords and its Application to Efficient Privacy-Preserving Proof of Location",
+    "venue": "Annual Computer Security Applications Conference",
+    "year": "2021",
+    "doi": "10.1145/3485832.3488009",
+    "authors": "Zheng Yang, Chenglu Jin, Jianting Ning*, Zengpeng Li, Tien Tuan Anh Dinh, Jianying Zhou"
+  },
+  {
+    "title": "A New Encrypted Data Switching Protocol: Bridging IBE and ABE Without Loss of Data Confidentiality",
+    "venue": "IEEE Access",
+    "year": "2019",
+    "doi": "10.1109/access.2019.2906290",
+    "authors": "Kai He, Yijun Mao, Jianting Ning*, Kaitai Liang, Xinyi Huang, Emmanouil Panaousis, George Loukas"
+  },
+  {
+    "title": "Blockchain-based access control for dynamic device management in microgrid",
+    "venue": "Peer-to-Peer Networking and Applications",
+    "year": "2022",
+    "doi": "10.1007/s12083-022-01316-5",
+    "authors": "Kai Zhang, Jinhu Yu, Chao Lin, Jianting Ning*"
+  },
+  {
+    "title": "Leakage-Resilient Easily Deployable and Efficiently Searchable Encryption (EDESE)",
+    "venue": "ACM Symposium on Access Control Models and Technologies (SACMAT)",
+    "year": "2025",
+    "doi": "10.1145/3734436.3734445",
+    "authors": "Jiaming Yuan, Yingjiu Li, Jun Li, Daoyuan Wu, Jianting Ning*, Yangguang Tian, Robert Huijie Deng"
+  },
+  {
+    "title": "A Dynamic Self-Healing Key Management Scheme for Wireless Sensor Networks Based on EBS",
+    "venue": "Research Journal of Applied Sciences Engineering and Technology",
+    "year": "2013",
+    "doi": "10.19026/rjaset.5.5061",
+    "authors": "Jianting Ning*, Xinchun Yin"
+  },
+  {
+    "title": "Accountable and Traceable Attribute-Based Encryption",
+    "venue": "Springer eBooks",
+    "year": "2025",
+    "doi": "10.1007/978-3-030-71522-9_1456",
+    "authors": "Jianting Ning*"
+  },
+  {
+    "title": "Attribute-Based Encryption",
+    "venue": "Springer eBooks",
+    "year": "2025",
+    "doi": "10.1007/978-3-030-71522-9_1454",
+    "authors": "Jianting Ning*"
+  },
+  {
+    "title": "Multi-Writer/Reader Forward and Backward Private DSSE With Bilateral Selection",
+    "venue": "IEEE TDSC",
+    "year": "2025",
+    "doi": "10.1109/tdsc.2025.3627926",
+    "authors": ""
+  },
+  {
+    "title": "HHGS: Forward-Secure Dynamic Group Signatures from Symmetric Primitives",
+    "venue": "Lecture Notes in Computer Science",
+    "year": "2026",
+    "doi": "10.1007/978-3-032-22931-1_9",
+    "authors": "Xuelian Cao, Zheng Yang, Daniël Reijsbergen, Jianting Ning*, Junming Ke, Zhiqiang Ma, Jianying Zhou"
+  },
+  {
+    "title": "Improved Multi-Scale Convolutional Neural Networks and Weight-Dropped Long Short-Term Memory for Detecting Advanced Persistent Threats in Industrial Internet of Things Environments",
+    "venue": "IEEE TDSC",
+    "year": "2026",
+    "doi": "10.1109/tdsc.2026.3739900",
+    "authors": ""
+  },
+  {
+    "title": "Robust and Redactable Blockchain From Pre-Constrained Threshold Chameleon Hash",
+    "venue": "IEEE TIFS",
+    "year": "2026",
+    "doi": "10.1109/tifs.2026.3757536",
+    "authors": ""
+  }
+]

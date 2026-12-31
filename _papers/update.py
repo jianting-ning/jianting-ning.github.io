@@ -1,0 +1,171 @@
+"""Build the biography's publication list. Run with Python 3.10+."""
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.parse import quote, urlencode
+from html import escape
+import json, re, sys, os, unicodedata
+
+ROOT = Path(__file__).resolve().parent
+ORCID = '0000-0001-7165-398X'
+
+
+def read(name):
+    return json.loads((ROOT / name).read_text(encoding='utf-8'))
+
+
+def save(name, rows):
+    (ROOT / name).write_text(json.dumps(rows, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+
+def norm(value):
+    return ''.join(c for c in unicodedata.normalize('NFKC', value or '').casefold() if c.isalnum())
+
+
+def venue_key(value):
+    return norm(re.sub(r'\b(20\d\d|\d+(?:st|nd|rd|th)|proceedings of|the|annual)\b', '', value.lower()))
+
+
+venues = {venue_key(label): k for k, aliases in read('venues.json').items() for label in aliases + [k]}
+holds = {d.lower() for d in read('hold.json')}
+manual = read('confirmed.json')
+automatic = read('automatic.json')
+extra = read('selected.json')
+pending = {norm(p['title']): p for p in read('review.json')}
+
+
+def match(x, y):
+    return bool(x.get('doi') and x['doi'].casefold() == y.get('doi', '').casefold()) or (
+        norm(x['title']) in {norm(y['title']), norm(y.get('alias'))} and bool(norm(x['title'])))
+
+
+def collect(title, venue, year, doi, authors=''):
+    if str(doi).lower().startswith('10.48550/arxiv.'):
+        doi = ''
+    if not norm(title):
+        return
+    known = venues.get(venue_key(venue))
+    item = dict(title=title.strip(), venue=known or venue, year=str(year or ''),
+                doi=doi or '', authors=authors)
+    for pub in manual + automatic:
+        if match(item, pub):
+            if not pub.get('doi') and item['doi'].startswith('10.') and pub['venue'] == known:
+                pub['doi'] = item['doi']
+            return
+    if authors and known and item['doi'].lower() not in holds:
+        item['source'] = 'OpenAlex'
+        automatic.append(item)
+    elif known or authors:
+        key = norm(title)
+        old = pending.get(key, {})
+        item['authors'] = item['authors'] or old.get('authors', '')
+        item['doi'] = item['doi'] or old.get('doi', '')
+        pending[key] = item
+
+
+def orcid_records(obj):
+    for group in obj['group']:
+        work = group['work-summary'][0]
+        doi = next((x['external-id-value'] for x in group['external-ids']['external-id']
+                    if x['external-id-type'] == 'doi' and x.get('external-id-relationship', 'self') == 'self'), '')
+        year = ((work.get('publication-date') or {}).get('year') or {}).get('value')
+        collect(work['title']['title']['value'], (work.get('journal-title') or {}).get('value') or '', year, doi)
+
+
+def examine(work):
+    if work.get('is_retracted') or work.get('type') in ('preprint', 'paratext', 'erratum'):
+        return
+    people = work.get('authorships', [])
+    def is_ning(person):
+        a = person.get('author') or {}
+        return (a.get('orcid') or '').rstrip('/').split('/')[-1] == ORCID and norm(
+            a.get('display_name')) in ('jiantingning', 'ningjianting')
+    marked = any(is_ning(person) and person.get('is_corresponding') is True for person in people)
+    names = ', '.join(('Jianting Ning' if is_ning(p) else (p.get('author') or {}).get('display_name') or '?')
+                      + ('*' if p.get('is_corresponding') is True else '') for p in people)
+    loc = work.get('primary_location') or {}
+    raw = loc.get('raw_source_name') or ''
+    venue = (loc.get('source') or {}).get('display_name') or raw
+    if venue_key(venue) not in venues and venue_key(raw) in venues:
+        venue = raw
+    collect(work.get('title'), venue, work.get('publication_year'),
+            (work.get('doi') or '').removeprefix('https://doi.org/'), names if marked else '')
+
+
+def get(url):
+    request = Request(url, headers={'Accept': 'application/json', 'User-Agent': 'NingHomepage/2.0'})
+    with urlopen(request, timeout=40) as response:
+        return json.load(response)
+
+
+def sync_openalex():
+    page = 1
+    while page <= 100:
+        query = {'filter': 'authorships.author.orcid:' + ORCID, 'per_page': 100, 'page': page}
+        if os.environ.get('OPENALEX_API_KEY'):
+            query['api_key'] = os.environ['OPENALEX_API_KEY']
+        data = get('https://api.openalex.org/works?' + urlencode(query))
+        for work in data['results']:
+            examine(work)
+        if len(data['results']) < 100 or page * 100 >= data['meta']['count']:
+            return
+        page += 1
+
+
+def paper(record, group):
+    title = record['title']
+    scholar = 'https://scholar.google.com/scholar?q=' + quote('"' + title + '"')
+    doi = record.get('doi', '')
+    url = record.get('url', '')
+    primary = 'https://doi.org/' + quote(doi) if doi.startswith('10.') else url
+    if not primary.startswith('https://'):
+        primary = scholar
+    label = 'DOI' if primary.startswith('https://doi.org/') else 'PDF' if primary.endswith('.pdf') else 'Publisher'
+    links = '' if primary == scholar else f'<a href="{escape(primary)}">{label} ↗︎</a>'
+    links += f'<a href="{escape(scholar)}">Scholar ↗︎</a>'
+    if record.get('source') == 'OpenAlex':
+        links += '<span lang="en">Correspondence via OpenAlex</span><span lang="zh">通讯身份由 OpenAlex 标注</span>'
+    if record.get('award'):
+        links += '<span class="award">★ Best Paper Award</span>'
+    authors = re.sub(r'Jianting Ning\*?', r'<b>\g<0></b>', escape(record['authors']))
+    year = escape(record['year'] or 'unknown')
+    alias = escape(record.get('alias', ''))
+    return (f'<div class="paper" data-list="{group}" data-year="{year}" data-alias="{alias}">\n'
+            f'<a class="title" href="{escape(primary)}">{escape(title)}</a>\n'
+            f'<div>{authors}</div>\n<div class="meta"><strong>{escape(record["venue"])}</strong>'
+            f'{links}</div>\n</div>')
+
+
+def render():
+    confirmed = manual + [x for x in automatic if x.get('doi','').lower() not in holds and not any(match(x, p) for p in manual)]
+    others = [x for x in extra if not any(match(x, p) for p in confirmed)]
+    rows = [(p, 'primary') for p in confirmed] + [(p, 'extra') for p in others]
+    blocks = []
+    for year in sorted({p['year'] for p, _ in rows}, reverse=True):
+        group = [paper(p, label) for p, label in rows if p['year'] == year]
+        blocks.append(f'<details open><summary>{escape(year or "—")} <small>({len(group)})</small></summary>')
+        blocks.extend(group)
+        blocks.append('</details>')
+    page = ROOT.parent / 'index.html'
+    h = page.read_text(encoding='utf-8')
+    assert h.count('<!--start-->') == h.count('<!--end-->') == 1 and confirmed
+    page.write_text(h.split('<!--start-->')[0] + '<!--start-->\n' + '\n'.join(blocks)
+                    + '\n<!--end-->' + h.split('<!--end-->')[1], encoding='utf-8')
+    review = [r for r in pending.values() if not any(match(r, p) for p in confirmed)]
+    save('confirmed.json', manual)
+    save('automatic.json', automatic)
+    save('review.json', review)
+    print(len(confirmed), 'corresponding-author entries,', len(others), 'other papers,', len(review), 'pending')
+
+
+if __name__ == '__main__':
+    if '--offline' not in sys.argv:
+        sources = [('ORCID', lambda: orcid_records(get('https://pub.orcid.org/v3.0/' + ORCID + '/works'))),
+                   ('OpenAlex', sync_openalex)]
+        for name, func in sources:
+            try:
+                func()
+                print(name, 'checked')
+            except Exception as exc:
+                # Never echo a request URL containing a key.
+                print(f'::warning::{name} skipped ({getattr(exc, "code", type(exc).__name__)}). Keeping saved papers.')
+    render()
