@@ -113,6 +113,16 @@ h3{font:600 1.12em/1.4 var(--display);color:var(--ink);margin:1.5em 0 .65em}
 .emails svg{flex:none;align-self:flex-start;margin-top:3px}
 .links .emails a{display:inline;white-space:nowrap;padding:0}
 @media(max-width:720px){.emails{gap:5px;width:100%}}
+@media(min-width:961px){
+html[lang=zh] #service dl{grid-template-columns:10.5em minmax(0,1fr);column-gap:1.4em}
+html[lang=zh] #service dt{white-space:nowrap}
+}
+@media(max-width:960px){
+html[lang=zh] #service dl{display:block}
+html[lang=zh] #service dt{margin:1em 0 .25em;font-weight:600;text-wrap:balance}
+}
+html[lang=zh] #service dd{overflow-wrap:normal;text-wrap:pretty}
+html[lang=zh] #service .journal{display:inline-block;max-width:100%}
 </style>
 </head>
 <body id="top">
@@ -768,16 +778,15 @@ h3{font:600 1.12em/1.4 var(--display);color:var(--ink);margin:1.5em 0 .65em}
 <dt><span lang="en">Associate editor</span><span lang="zh">副编辑</span></dt><dd><span lang="en">IEEE Transactions on Information Forensics and Security (IEEE TIFS)<br>IEEE Open Journal of the Communications Society (IEEE OJ-COMS)</span><span lang="zh">IEEE Transactions on Information Forensics and Security (IEEE TIFS)、IEEE Open Journal of the Communications Society (IEEE OJ-COMS)</span></dd>
 <dt><span lang="en">Editor or guest editor</span><span lang="zh">编委或客座编委</span></dt><dd><span lang="en">Sensors<br>Security and Communication Networks<br>International Journal of Distributed Sensor Networks<br>Transactions on Emerging Telecommunications Technologies</span><span lang="zh">Sensors、Security and Communication Networks、International Journal of Distributed Sensor Networks、Transactions on Emerging Telecommunications Technologies 等</span></dd>
 <dt><span lang="en">Youth editorial boards</span><span lang="zh">国际期刊青年编委</span></dt><dd><span lang="en">Research · Cybersecurity</span><span lang="zh">Research、Cybersecurity 等</span></dd>
-<dt><span lang="en">Youth editorial boards in China</span><span lang="zh">国内期刊青年编委</span></dt><dd><span lang="en">Journal of Cryptologic Research · Journal of Information Security · Journal of Cybersecurity Science · Journal of Xi’an University of Posts and Telecommunications · Journal of Fujian Normal University</span><span lang="zh">《密码学报》、《信息安全学报》、《网络空间安全科学学报》、《西安邮电大学学报》、《福建师范大学学报》等</span></dd>
-<dt><span lang="en">Special issues</span><span lang="zh">专题编委</span></dt><dd><span lang="en">Journal of Information Security · Computer Technology and Development</span><span lang="zh">《信息安全学报》、《计算机技术与发展》等</span></dd>
+<dt><span lang="en">Youth editorial boards in China</span><span lang="zh">国内期刊青年编委</span></dt><dd><span lang="en">Journal of Cryptologic Research · Journal of Information Security · Journal of Cybersecurity Science · Journal of Xi’an University of Posts and Telecommunications · Journal of Fujian Normal University</span><span lang="zh"><span class="journal">《密码学报》、</span><span class="journal">《信息安全学报》、</span><span class="journal">《网络空间安全科学学报》、</span><span class="journal">《西安邮电大学学报》、</span><span class="journal">《福建师范大学学报》等</span></span></dd>
+<dt><span lang="en">Special issues</span><span lang="zh">专题编委</span></dt><dd><span lang="en">Journal of Information Security · Computer Technology and Development</span><span lang="zh"><span class="journal">《信息安全学报》、</span><span class="journal">《计算机技术与发展》等</span></span></dd>
 <dt><span lang="en">Vice chair</span><span lang="zh">青年编委会副主任委员</span></dt><dd><span lang="en">Young Editorial Board, Computer Engineering</span><span lang="zh">《计算机工程》</span></dd>
 </dl><h3 id="committees"><span lang="en">Professional committees</span><span lang="zh">学会与专家委员会</span></h3><dl>
-<dt><span lang="en">Public-key cryptography</span><span lang="zh">公钥密码</span></dt><dd><span lang="en">Member, Public-Key Cryptography Expert Group, China’s Global Call for Next-Generation Commercial Cryptographic Algorithms (NGCC)</span><span lang="zh">中国新一代商用密码算法全球征集（NGCC）公钥密码算法征集专家组成员</span></dd>
+<dt><span lang="en">Expert committees</span><span lang="zh">专家委员会</span></dt><dd><span lang="en">Member, Public-Key Cryptography Expert Group, China’s Global Call for Next-Generation Commercial Cryptographic Algorithms (NGCC)<br>Member, Digital Fujian Expert Committee</span><span lang="zh">中国新一代商用密码算法全球征集（NGCC）公钥密码算法征集专家组成员、数字福建专家委员会委员</span></dd>
 <dt><span lang="en">Cryptography</span><span lang="zh">密码学</span></dt><dd><span lang="en">Third Technical Committee on Security Protocols, Chinese Association for Cryptologic Research</span><span lang="zh">中国密码学会第三届安全协议专委会委员</span></dd>
 <dt><span lang="en">Big data security and privacy computing</span><span lang="zh">大数据安全与隐私计算</span></dt><dd><span lang="en">Second Committee on Big Data Security and Privacy Computing, Chinese Information Processing Society of China</span><span lang="zh">中国中文信息学会第二届大数据安全与隐私计算专委会委员</span></dd>
 <dt><span lang="en">Industrial control security in power systems</span><span lang="zh">电力工控系统安全</span></dt><dd><span lang="en">First Committee on Information Security for Power Industrial Control Systems, China Electrotechnical Society</span><span lang="zh">中国电工技术学会电力工控系统信息安全第一届专委会委员</span></dd>
 <dt><span lang="en">Network and system security</span><span lang="zh">网络与系统安全</span></dt><dd><span lang="en">CCF Technical Committee on Network and System Security</span><span lang="zh">CCF 网络与系统安全专业委员会委员</span></dd>
-<dt><span lang="en">Digital Fujian</span><span lang="zh">数字福建</span></dt><dd><span lang="en">Member, Digital Fujian Expert Committee</span><span lang="zh">数字福建专家委员会委员</span></dd>
 </dl><h3><span lang="en">Review panels and invited lectures</span><span lang="zh">评审与特邀报告</span></h3><dl>
 <dt><span lang="en">Research funding</span><span lang="zh">科研项目与人才</span></dt><dd><span lang="en">Panel reviewer for NSFC talent programs, the Ministry of Science and Technology’s National Key R&amp;D Program, major projects in Hubei and high-level talent programs in Henan. I also review national postdoctoral funding applications and Guangdong key laboratories.</span><span lang="zh">担任国家自然科学基金委人才项目、科技部国家重点研发计划项目、湖北省重大项目、河南省高层次人才项目等会评专家，受邀评审国家资助博士后研究人员计划、广东省重点实验室等。</span></dd>
 <dt><span lang="en">Education</span><span lang="zh">教育与学科评估</span></dt><dd><span lang="en">Reviewer for national first-class undergraduate courses, Double First-Class university evaluations and doctoral dissertation innovation assessments during the 14th Five-Year Plan.</span><span lang="zh">受邀参与国家级一流本科课程、“双一流”建设高校成效、“十四五”期间博士学位论文创新水平等评审工作。</span></dd>
